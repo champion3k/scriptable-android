@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#0A84FF</color>
+    <color name="accent_dim">#330A84FF</color>
+    <color name="bg">#000000</color>
+    <color name="surface">#1C1C1E</color>
+    <color name="surface_high">#2C2C2E</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8E8E93</color>
+    <color name="divider">#2C2C2E</color>
+    <color name="danger">#FF453A</color>
+    <color name="success">#30D158</color>
+    <color name="warning">#FFD60A</color>
+    <color name="sheet">#1C1C1E</color>
+    <color name="settings_group">#2C2C2E</color>
+    <color name="code_bg">#1C1C1E</color>
+    <color name="preview_bg">#161618</color>
+    <color name="editor_toolbar">#2C2C2E</color>
+    <color name="log_field">#3A3A44</color>
+</resources>
