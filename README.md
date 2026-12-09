@@ -7,6 +7,8 @@
 [![Beta](https://img.shields.io/badge/status-beta-0A84FF?style=flat-square)](https://github.com/champion3k/scriptable-android/releases)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.x-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org)
+[![Downloads](https://img.shields.io/github/downloads/champion3k/scriptable-android/total?style=flat-square&label=downloads&color=0A84FF)](https://github.com/champion3k/scriptable-android/releases)
+
 
 An independent, open-source Scriptable port for Android. Write JavaScript, preview widgets in S/M/L,
 and place real widgets on the Home Screen — with the Scriptable look and a working JavaScript API subset.
@@ -25,6 +27,13 @@ and place real widgets on the Home Screen — with the Scriptable look and a wor
 
 > The APK is hosted on the [Releases](https://github.com/champion3k/scriptable-android/releases) page.
 > Debug builds are not published.
+
+## Download stats
+
+[![Total downloads](https://img.shields.io/github/downloads/champion3k/scriptable-android/total?style=flat-square&label=total%20downloads&color=0A84FF)](https://github.com/champion3k/scriptable-android/releases)
+[![Beta APK downloads](https://img.shields.io/github/downloads/champion3k/scriptable-android/v1.0-beta/Scriptable-Android-1.0-beta.apk?style=flat-square&label=beta%20downloads&color=30D158)](https://github.com/champion3k/scriptable-android/releases/tag/v1.0-beta)
+
+GitHub counts release downloads automatically. Badges update after each download.
 
 ## Screenshots
 
